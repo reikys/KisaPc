@@ -1,0 +1,16 @@
+결과/
+점검결과/
+증적/
+백업/
+assets/
+*.log
+*.csv
+*.json
+*.sha256
+*.png
+*.zip
+*.html
+*.local.psd1
+실행로그.txt
+.env
+.DS_Store
